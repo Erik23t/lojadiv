@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Site exemplo completo — empresa, serviços e contato" />
+    <title>Minha Empresa — Soluções Web</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">Minha<span>Empresa</span></a>
+        <nav class="nav" aria-label="Navegação principal">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <h1>Construímos experiências digitais que encantam</h1>
+          <p>Design, desenvolvimento e estratégia para marcas que querem crescer online.</p>
+          <p class="hero-cta"><a class="btn primary" href="#contato">Fale Conosco</a> <a class="btn ghost" href="#portfolio">Ver Projetos</a></p>
+        </div>
+      </section>
+
+      <section id="servicos" class="section services">
+        <div class="container">
+          <h2>Nossos Serviços</h2>
+          <div class="grid grid-3">
+            <article class="card">
+              <h3>Web Design</h3>
+              <p>Layouts responsivos e acessíveis com foco em conversão e usabilidade.</p>
+            </article>
+            <article class="card">
+              <h3>Desenvolvimento</h3>
+              <p>Aplicações web modernas usando as melhores práticas e performance.</p>
+            </article>
+            <article class="card">
+              <h3>Marketing Digital</h3>
+              <p>Estrategias de SEO, conteúdo e campanhas para aumentar sua presença online.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section portfolio">
+        <div class="container">
+          <h2>Projetos Recentes</h2>
+          <div class="grid grid-3">
+            <figure class="project-card">
+              <img alt="Projeto A" src="https://via.placeholder.com/600x400?text=Projeto+A" />
+              <figcaption>
+                <strong>Projeto A</strong>
+                <p>Loja virtual com checkout otimizado e performance elevada.</p>
+              </figcaption>
+            </figure>
+            <figure class="project-card">
+              <img alt="Projeto B" src="https://via.placeholder.com/600x400?text=Projeto+B" />
+              <figcaption>
+                <strong>Projeto B</strong>
+                <p>Plataforma de conteúdo com leitura agradável e navegação intuitiva.</p>
+              </figcaption>
+            </figure>
+            <figure class="project-card">
+              <img alt="Projeto C" src="https://via.placeholder.com/600x400?text=Projeto+C" />
+              <figcaption>
+                <strong>Projeto C</strong>
+                <p>Aplicativo interno para automação de processos administrativos.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section about">
+        <div class="container">
+          <h2>Sobre Nós</h2>
+          <div class="about-grid">
+            <p>Somos uma equipe multidisciplinar apaixonada por criar produtos digitais que geram resultados reais. Acreditamos em processos transparentes, entregas contínuas e parceria de longo prazo.</p>
+            <ul>
+              <li><strong>Missão:</strong> Ajudar empresas a crescer online.</li>
+              <li><strong>Visão:</strong> Ser referência em soluções digitais locais.</li>
+              <li><strong>Valores:</strong> Transparência, compromisso e qualidade.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section contact">
+        <div class="container">
+          <h2>Contato</h2>
+          <div class="contact-grid">
+            <form id="contact-form" class="contact-form" novalidate>
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" required />
+
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" required />
+
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+
+              <button class="btn primary" type="submit">Enviar Mensagem</button>
+            </form>
+
+            <aside class="contact-info">
+              <h3>Informações</h3>
+              <p>Telefone: <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+              <p>E-mail: <a href="mailto:contato@minhaempresa.com">contato@minhaempresa.com</a></p>
+              <p>Endereço: Rua Exemplo, 123 — São Paulo, SP</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> MinhaEmpresa. Todos os direitos reservados.</p>
+        <ul class="social">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
